@@ -1,0 +1,1020 @@
+.HGrund {
+	background-color: #0000A0;
+	font-family: Arial;
+	color: #FFFFFF;
+	font-style: normal;
+	font-size: 14pt;
+}
+
+.gelb {
+	background-color: #FFFF00;
+}
+
+H1,H2,H3,H4,H5,H6 {
+	font-weight: 700;
+}
+
+.mittig {
+	text-align: center
+}
+
+.links {
+	text-align: left;
+}
+.rechts {
+	text-align: right;
+}
+
+.weiss {
+	background-color: #FFFFFF;
+}
+
+.rot {
+	background-color: #FF0000;
+}
+
+input:disabled {
+	background: #E6E6E6;
+}
+
+input[type=text]:focus {
+	background-color: lightblue;
+}
+
+.textschwarz {
+	color: #000000;
+}
+
+.hellgrau {
+	background-color: #8080AA
+}
+
+.grau {
+	background-color: #808080
+}
+
+.schwarz {
+	background-color: #000000;
+}
+
+.blau {
+	background-color: #00BFFF
+}
+
+.hellgruen {
+	background-color: #00CC00
+}
+
+.orange {
+	background-color:
+}
+
+.hellblau {
+	background-color: #00BFFF
+}
+
+.flex {
+	display: flex;
+	justify-content: flex-start;
+	flex-wrap: wrap;
+}
+
+.flex>DIV {
+	margin: 0px;
+	border-radius: 0px 20px 0px 0px;
+	padding: 1px;
+	border: 0px solid #bbb;
+	font-size: 24pt;
+	color: #666;
+}
+
+A {
+	color: #000000;
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 11pt;
+}
+
+A.Inhalt {
+	font-size: 14pt;
+	font-height: 120%;
+	color: #000000;
+	font-weight: 700;
+}
+
+A.HRef {
+	font-size: 14pt;
+	font-height: 120%;
+	color: #000000;
+	text-decoration: normal;
+	font-weight: 700;
+}
+
+A.BAFehler:link {
+	font-size: 14pt;
+	font-height: 100%;
+	color: #FFFFFF;
+	background: #FF0000;
+	text-decoration: normal;
+	font-weight: 400;
+}
+
+A.BAFehler:visited {
+	color: #ffffff;
+}
+
+A.BAFehler:hover {
+	background: #66ff66;
+}
+
+A.knopf:link,A.knopf:visited {
+	background-color: yellow;
+	border-radius: 0px 20px 0px 0px;
+	color: black;
+	font-size: 20pt;
+	padding: 14px 25px;
+	text-align: center;
+	text-decoration: none;
+	display: inline-block;
+}
+
+A.knopf:hover,A.knopf:active {
+	background-color: orange;
+}
+
+div.sdblatt a {
+	font-size: 14pt;
+	font-height: 160%;
+	color: #FF0000;
+	text-decoration: normal;
+	font-weight: 700;
+}
+
+div.dkopf {
+	font-size: 22pt;
+	font-weight: bold;
+}
+
+div.dform {
+	float: left;
+	width: 0pt;
+}
+
+.ammkreis {
+	background-color: green;
+	position: absolute;
+	width: 230px;
+	height: 230px;
+	top: 300px;
+	left: 500px;
+	border: 1px solid black;
+	text-align: center;
+	border-radius: 110px;
+}
+
+.ammkreis:hover {
+	background: #262626;
+}
+
+.gefkreis {
+	background-color: green;
+	position: absolute;
+	width: 200px;
+	height: 40px;
+	top: 100px;
+	left: 500px;
+	border: 1px solid black;
+	text-align: center;
+	border-radius: 50px;
+}
+
+.gefkreis:hover {
+	background: #262626;
+}
+
+.gefkreis2 {
+	background-color: green;
+	position: absolute;
+	width: 200px;
+	height: 40px;
+	top: 470px;
+	left: 900px;
+	border: 1px solid black;
+	text-align: center;
+	border-radius: 50px;
+}
+
+.gefkreis2:hover {
+	background: red;
+}
+
+.anlkreis {
+	background-color: green;
+	position: absolute;
+	width: 200px;
+	height: 40px;
+	top: 200px;
+	left: 500px;
+	border: 1px solid black;
+	text-align: center;
+	border-radius: 50px;
+}
+
+.anlkreis:hover {
+	background: red;
+}
+
+.bakreis {
+	background-color: green;
+	position: absolute;
+	width: 200px;
+	height: 40px;
+	top: 300px;
+	left: 800px;
+	border: 1px solid black;
+	text-align: center;
+	border-radius: 50px;
+}
+
+.bakreis:hover {
+	background: #262626;
+}
+
+.genkreis {
+	background-color: green;
+	position: absolute;
+	width: 200px;
+	height: 40px;
+	top: 300px;
+	left: 850px;
+	border: 1px solid black;
+	text-align: center;
+	border-radius: 50px;
+}
+
+.genkreis:hover {
+	background: red;
+}
+
+.abfkreis {
+	background-color: green;
+	position: absolute;
+	width: 200px;
+	height: 40px;
+	top: 600px;
+	left: 500px;
+	border: 1px solid black;
+	text-align: center;
+	border-radius: 50px;
+}
+
+.abfkreis:hover {
+	background: red;
+}
+
+.abfstkreis {
+	background-color: green;
+	position: absolute;
+	width: 200px;
+	height: 40px;
+	top: 700px;
+	left: 300px;
+	border: 1px solid black;
+	text-align: center;
+	border-radius: 50px;
+}
+
+.abfstkreis:hover {
+	background: red;
+}
+
+.abfvgkreis {
+	background-color: green;
+	position: absolute;
+	width: 200px;
+	height: 40px;
+	top: 700px;
+	left: 700px;
+	border: 1px solid black;
+	text-align: center;
+	border-radius: 50px;
+}
+
+.abfvgkreis:hover {
+	background: red;
+}
+
+.infkreis {
+	background-color: green;
+	position: absolute;
+	width: 200px;
+	height: 40px;
+	top: 300px;
+	left: 200px;
+	border: 1px solid black;
+	text-align: center;
+	border-radius: 50px;
+}
+
+.infkreis:hover {
+	background: red;
+}
+
+.verwkreis {
+	background-color: green;
+	position: absolute;
+	width: 200px;
+	height: 40px;
+	top: 400px;
+	left: 200px;
+	border: 1px solid black;
+	text-align: center;
+	border-radius: 50px;
+}
+
+.verwkreis:hover {
+	background: red;
+}
+
+.verwkreisst {
+	background-color: green;
+	position: absolute;
+	width: 200px;
+	height: 40px;
+	top: 470px;
+	left: 150px;
+	border: 1px solid black;
+	text-align: center;
+	border-radius: 50px;
+}
+
+.verwkreisst:hover {
+	background: red;
+}
+
+.round-button {
+	width: 10%;
+	height: 0;
+	padding-bottom: 10%;
+	border-radius: 50%;
+	border: 2px solid #f5f5f5;
+	overflow: hidden;
+	background: #464646;
+	box-shadow: 0 0 3px gray;
+	top: 250px;
+	left: 400px;
+}
+
+.round-button:hover {
+	background: #262626;
+}
+
+.round-button img {
+	display: block;
+	width: 76%;
+	padding: 12%;
+	height: auto;
+}
+
+div.dreieck {
+	width: 0;
+	height: 0;
+	border-left: 50px solid transparent;
+	border-right: 50px solid transparent;
+	border-bottom: 100px solid #00ff00;
+}
+
+div.zeile {
+	background-color: #COCOCO;
+	padding-top: 5px;
+	padding-left: 10px;
+	margin-left: 1px;
+	width: 1790px;
+	height: 22pt;
+}
+
+div.zeilebenutzer {
+	background-color: #COCOCO;
+	padding-top: 5px;
+	padding-left: 10px;
+	margin-left: 1px;
+	width: 2490px;
+	height: 22pt;
+}
+
+div.zeileadr {
+	background-color: #COCOCO;
+	padding-top: 5px;
+	padding-left: 10px;
+	margin-left: 10px;
+	width: 1890px;
+	height: 22pt;
+}
+
+div.zeile2 {
+	background-color: #COCOCO;
+	padding-top: 1px;
+	width: 1800px;
+	height: 23pt;
+}
+
+div.zeile0fix {
+	top: 80px;
+	left: 10px;
+	padding-top: 5px;
+	padding-left: 10px;
+	width: 1800px;
+	position: fixed;
+	height: 20pt;
+	z-index: 100;
+}
+
+div.zeile1fix {
+	top: 110px;
+	left: 10px;
+	background-color: #C0C0C0;
+	padding-top: 5px;
+	padding-left: 10px;
+	width: 1800px;
+	position: fixed;
+	height: 20pt;
+	margin-bottom: 5px;
+	z-index: 101;
+}
+
+div.zeile2fix {
+	top: 140px;
+	left: 10px;
+	background-color: #C0C0C0;
+	padding-top: 5px;
+	padding-left: 10px;
+	width: 1800px;
+	position: fixed;
+	height: 20pt;
+	margin-bottom: 5px;
+	z-index: 101;
+}
+
+div.zeilefix {
+	top: 110px;
+	left: 1px;
+	background-color: #C0C0C0;
+	padding-top: 5px;
+	padding-left: 10px;
+	width: 1805px;
+	position: fixed;
+	height: 20pt;
+	margin-bottom: 5px;
+	z-index: 101;
+}
+
+div.zeile0fixelb {
+	top: 80px;
+	left: 10px;
+	padding-top: 5px;
+	padding-left: 15px;
+	width: 1800px;
+	position: fixed;
+	height: 20pt;
+	margin-bottom: 5px;
+	z-index: 101;
+}
+
+div.zeile1fixelb {
+	top: 110px;
+	left: 10px;
+	background-color: #C0C0C0;
+	padding-top: 5px;
+	padding-left: 15px;
+	width: 1800px;
+	position: fixed;
+	height: 20pt;
+	margin-bottom: 5px;
+	z-index: 101;
+}
+
+div.zeile2fixelb {
+	top: 140px;
+	left: 10px;
+	background-color: #C0C0C0;
+	padding-top: 5px;
+	padding-left: 15px;
+	width: 1800px;
+	position: fixed;
+	height: 20pt;
+	margin-bottom: 5px;
+	z-index: 101;
+}
+
+div.cleaner {
+	clear: both;
+}
+
+div.ffeld {
+	float: left;
+}
+
+div.ffeld20 {
+	float: left;
+	width: 20px;
+}
+
+div.ffeld50 {
+	float: left;
+	width: 50px;
+}
+
+div.ffeld70 {
+	float: left;
+	width: 70px;
+}
+
+div.ffeld80 {
+	float: left;
+	width: 80px;
+}
+
+div.ffeld100 {
+	float: left;
+	width: 100px;
+}
+
+div.ffeld120 {
+	float: left;
+	width: 120px;
+}
+
+div.ffeld150 {
+	float: left;
+	width: 150px;
+}
+
+div.ffeld200 {
+	float: left;
+	width: 200px;
+}
+
+div.ffeld250 {
+	float: left;
+	width: 250px;
+}
+
+div.ffeld300 {
+	float: left;
+	width: 300px;
+}
+
+div.ffeld350 {
+	float: left;
+	width: 350px;
+}
+
+div.ffeld400 {
+	float: left;
+	width: 400px;
+}
+
+div.ffeld440 {
+	float: left;
+	width: 440px;
+}
+
+div.ffeld500 {
+	float: left;
+	width: 500px;
+}
+
+div.ffeld600 {
+	float: left;
+	width: 600px;
+}
+
+div.ffeld700 {
+	float: left;
+	width: 700px;
+}
+
+div.ffeld800 {
+	float: left;
+	width: 800px;
+}
+
+div.ffeld900 {
+	float: left;
+	width: 900px;
+}
+
+div.ffeld1000 {
+	float: left;
+	width: 1000px;
+}
+div.ffeld1300 {
+	float: left;
+	width: 1300px;
+}
+div.ffeld1500 {
+	float: left;
+	width: 1800px;
+}
+
+#menuebox {
+	position: fixed;
+	top: 0px;
+	left: 0px;
+	width: 1890px;
+	height: 80px;
+	padding-left: 10px;
+	background-color: #0000A0;
+	z-index: 200;
+}
+
+#abstandsbox {
+	position: fixed;
+	top: 80px;
+	left: 0px;
+	width: 1890px;
+	height: 55px;
+	padding-left: 10px;
+	background-color: #0000A0;
+	z-index: 100;
+}
+
+#listenbox {
+	position: absolute;
+	top: 180px;
+	left: 0px;
+	width: 1860px;
+	padding-left: 10px;
+	z-index: 10; -
+	-overflow-y: scroll;
+}
+
+#hsaetzebox {
+	position: absolute;
+	top: 22%;
+	left: 250px;
+	background-color: #A9A9A9;
+	width: 950px;
+	border: 3px solid #000000;
+	z-index: 100;
+}
+
+#inaktivbox {
+	position: absolute;
+	top: 40%;
+	left: 1050px;
+	background-color: #FF9900;
+	width: 350px;
+	border: 1px solid #000000;
+	z-index: 100;
+}
+
+#brandbox {
+	position: absolute;
+	top: 25%;
+	left: 900px;
+	background-color: #A9A9A9;
+	width: 550px;
+	border: 3px solid #000000;
+	z-index: 100;
+}
+
+#schutzbox {
+	position: absolute;
+	top: 25%;
+	left: 250px;
+	padding-left: 20px;
+	background-color: #A9A9A9;
+	width: 1360px;
+	border: 3px solid #000000;
+	z-index: 100;
+}
+
+div.szeile {
+	padding-top: 5px;
+	padding-left: 20px;
+	margin-left: 10px;
+	width: 1280px;
+	height: 20pt;
+}
+
+#gefkzbox {
+	position: absolute;
+	top: 40%;
+	left: 450px;
+	background-color: #A9A9A9;
+	width: 850px;
+	border: 3px solid #000000;
+	z-index: 100;
+}
+
+#psaetzebox {
+	position: absolute;
+	top: 25%;
+	left: 300px;
+	background-color: #A9A9A9;
+	width: 1550px;
+	border: 3px solid #000000;
+	z-index: 100;
+}
+
+#euhsaetzebox {
+	position: absolute;
+	top: 50%;
+	left: 250px;
+	background-color: #A9A9A9;
+	width: 950px;
+	border: 3px solid #000000;
+	z-index: 100;
+}
+
+#abtbox {
+	position: absolute;
+	top: 35%;
+	left: 950px;
+	background-color: #A9A9A9;
+	width: 650px;
+	border: 3px solid #000000;
+	z-index: 100;
+}
+
+#hinweisebox {
+	position: absolute;
+	top: 22%;
+	left: 250px;
+	background-color: #A9A9A9;
+	border: 3px solid #000000;
+	z-index: 100;
+}
+
+div.hzeile {
+	padding-top: 5px;
+	padding-left: 20px;
+	margin-left: 10px;
+	width: 900px;
+	height: 20pt;
+}
+
+div.abtzeile {
+	padding-top: 5px;
+	padding-left: 20px;
+	margin-left: 10px;
+	width: 600px;
+	height: 20pt;
+}
+
+#dokumentebox {
+	position: absolute;
+	top: 22%;
+	left: 150px;
+	background-color: #A9A9A9;
+	border: 3px solid #000000;
+	z-index: 100;
+}
+
+div.dokuzeile {
+	padding-top: 5px;
+	padding-left: 20px;
+	margin-left: 10px;
+	width: 950px;
+	height: 20pt;
+}
+
+div.pzeile {
+	padding-top: 5px;
+	padding-left: 20px;
+	margin-left: 10px;
+	width: 1450px;
+	height: 20pt;
+}
+
+div.gefkzzeile {
+	padding-top: 5px;
+	padding-left: 20px;
+	margin-left: 10px;
+	width: 800px;
+	height: 35pt;
+}
+
+div.brandzeile {
+	padding-top: 2px;
+	padding-left: 20px;
+	margin-left: 4px;
+	width: 460px;
+	height: 20pt;
+}
+
+div.schutzzeile {
+	padding-top: 2px;
+	padding-left: 10px;
+	margin-left: 4px;
+	width: 920px;
+	height: 20pt;
+}
+
+.help {
+	background: #9FDAEE;
+	border: 1px solid #2BB0D7;
+}
+
+.feldanzeige {
+	border-bottom: 1px dotted #000000;
+	color: #000000;
+	outline: none;
+	cursor: help;
+	text-decoration: none;
+	position: relative;
+	z-index: 20;
+}
+
+.feldanzeige span {
+	margin-left: -366em;
+	position: absolute;
+}
+
+.feldanzeige:hover span {
+	font-family: Arial;
+	position: absolute;
+	left: -10em;
+	top: -4em;
+	z-index: 122;
+	margin-left: 0;
+	width: 450px;
+}
+
+.help2 {
+	background: #9FDAEE;
+	border: 3px solid #2BB0D7;
+}
+
+.feldanzeige2 {
+	border-bottom: 1px dotted #000000;
+	color: #FFFFFF;
+	outline: none;
+	cursor: help;
+	text-decoration: none;
+	position: relative;
+	z-index: 20;
+}
+
+.feldanzeige2 span {
+	margin-left: -266em;
+	position: absolute;
+}
+
+.feldanzeige2:hover span {
+	position: absolute;
+	color: #000000;
+	left: 5em;
+	top: -4em;
+	z-index: 122;
+	margin-left: 0;
+	width: 1450px;
+}
+
+.help7 {
+	background: #9FDAEE;
+	border: 1px dotted #2BB0D7;
+}
+
+.feldanzeige7 {
+	border-bottom: 1px dotted #000000;
+	font-size: 14pt;
+	font-style: normal;
+	font-weight: 200;
+	color: #FFFFFF;
+	outline: none;
+	cursor: help;
+	text-decoration: none;
+	position: relative;
+	z-index: 20;
+}
+
+.feldanzeige7 span {
+	margin-left: -266em;
+	position: absolute;
+}
+
+.feldanzeige7:hover span {
+	position: absolute;
+	color: #000000;
+	left: 5em;
+	top: -4em;
+	z-index: 122;
+	margin-left: 0;
+	width: 245px;
+}
+
+.help8 {
+	background: #9FDAEE;
+	border: 1px dotted #2BB0D7;
+}
+
+.feldanzeige8 {
+	border-bottom: 1px dotted #000000;
+	font-size: 14pt;
+	font-style: normal;
+	font-weight: 200;
+	color: #FFFFFF;
+	outline: none;
+	cursor: help;
+	text-decoration: none;
+	position: relative;
+	z-index: 20;
+}
+
+.feldanzeige8 span {
+	margin-left: -266em;
+	position: absolute;
+}
+
+.feldanzeige8:hover span {
+	position: absolute;
+	color: #000000;
+	left: 1em;
+	top: 0em;
+	z-index: 22;
+	margin-left: 0;
+	width: 280px;
+}
+
+.hilfeanzeige {
+	font-family: Arial;
+	color: #FFFFFF;
+	font-style: normal;
+	font-size: 14pt;
+	font-weight: 500;
+	cursor: help;
+	position: relative;
+	z-index: 20;
+}
+
+.hilfeanzeige span {
+	margin-left: 150em;
+	position: absolute;
+}
+
+.hilfeanzeige:hover span {
+	position: absolute;
+	left: 10em;
+	top: -4em;
+	z-index: 122;
+	margin-left: 0;
+	background-color: #00CC00;
+	width: 450px;
+}
+
+.hinweiseaz {
+	border-bottom: 1px dotted #000000;
+	color: #000000;
+	outline: none;
+	cursor: help;
+	text-decoration: none;
+	position: relative;
+	z-index: 20;
+}
+
+.hinweiseaz span {
+	margin-left: -266em;
+	position: absolute;
+}
+
+.hinweiseaz:hover span {
+	font-family: Arial;
+	position: absolute;
+	left: -5em;
+	top: -4em;
+	z-index: 122;
+	margin-left: 0;
+	width: 550px;
+}
+
+#tabellenliste {
+	position: absolute;
+	top: 160px;
+	left: 1px;
+	padding-top: 5px;
+	padding-left: 10px;
+	width: 1805px;
+	margin-bottom: 5px;
+}
+
+#tabellenliste3 {
+	position: absolute;
+	top: 180px;
+	left: 1px;
+	padding-top: 5px;
+	padding-left: 10px;
+	width: 1805px;
+	margin-bottom: 5px;
+}
+
+#ListeGefahrstoffe {
+	position: absolute;
+	top: 180px;
+	left: 1px;
+	padding-top: 5px;
+	padding-left: 10px;
+	width: 1805px;
+	margin-bottom: 5px;
+}
